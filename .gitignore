@@ -73,3 +73,18 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# VS Codeの設定フォルダを除外
+.vscode/
+.vsconfig
+
+# GitHubフォルダを除外
+.github/
+
+# すべての.mdファイルを除外（ただしREADME.mdは残す）
+*.md
+!README.md
+
+# 参考情報・元素材
+参考情報/
+元素材/
