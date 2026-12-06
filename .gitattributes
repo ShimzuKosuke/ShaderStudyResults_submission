@@ -15,4 +15,3 @@
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
-Assets/Font/Murecho-Medium[[:space:]]SDF.asset filter=lfs diff=lfs merge=lfs -text
