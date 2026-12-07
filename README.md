@@ -42,7 +42,6 @@ Assets/WorkSpace/
 |   ├── DatabaseDef/        # デモ用のデータ定義
 |   ├── DemoManagement/     # デモ用のシーン管理・カメラ制御
 |   ├── Others/             # ScriptableRendererFeatureやその他の補助スクリプト
-|   ├── Memo/               # 学習メモ
 |   ├── UI/                 # UIウィジェット定義・UI制御・UI用ヘルパー
 | 
 └── Shader/                 # URP向けカスタムシェーダー(HLSL / ShaderLab)
@@ -60,7 +59,7 @@ Assets/WorkSpace/
 3. アンインストールする場合は、解凍したフォルダごと削除してください。
 
 ### Unity エディタでプロジェクトを開く場合
-1. 本リポジトリをクローン(またはZIPダウンロード)し、Unity Hub からプロジェクトを追加します。
+1. 本リポジトリをクローンし、Unity Hub からプロジェクトを追加します。
 2. `.gitignore` により `Library/` 等のキャッシュフォルダを除外しているため、**初回起動時はアセットの再インポートに 5〜10分程度**かかる場合があります。
 
 ---
