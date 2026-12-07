@@ -74,8 +74,6 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
-*.asset
-
 # VS Codeの設定フォルダを除外
 .vscode/
 .vsconfig
